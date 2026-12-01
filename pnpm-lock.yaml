@@ -191,8 +191,8 @@ importers:
         specifier: ^0.1.1
         version: 0.1.1(mdsvex@1.0.1(katex@0.16.47)(svelte@5.58.1(@typescript-eslint/types@8.58.1))(vite@8.3.8(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.7.0)))(svelte@5.58.1(@typescript-eslint/types@8.58.1))
       '@mdsvex/prettier-plugin':
-        specifier: ^0.1.1
-        version: 0.1.1(prettier@3.10.1)
+        specifier: ^0.1.2
+        version: 0.1.2(prettier@3.10.1)
       '@resvg/resvg-js':
         specifier: ^2.6.2
         version: 2.6.2
@@ -743,6 +743,9 @@ packages:
   '@mdsvex/parse@1.0.0':
     resolution: {integrity: sha512-Sry8euoZgvG+GSFsuvI1KhZXXIePe+WQwddXcQEkd4UKBvjx5KCtOHMam9Cwd+li3URRKs4LjvauCaXwz706MA==}
 
+  '@mdsvex/parse@1.1.0':
+    resolution: {integrity: sha512-WDzylNPcaGh5rNiSlwZdkVPLFEbmSXIhzZ1t58qY984jywM/Wy60UC0EOC7znyEBjErPV/aX5aEvKGXZAK8N/A==}
+
   '@mdsvex/plugin-anchors@0.1.1':
     resolution: {integrity: sha512-uu2EnxVAnrl1aVHkHeUN5hhfx+F6KMa+zWKO25BTZpwZsbJuvlk/tejNG9EN65baOuUd7OUN5J9Iuz892uXqvg==}
     peerDependencies:
@@ -759,8 +762,8 @@ packages:
       mdsvex: ^1.0.0-next.2
       svelte: ^5.20.0
 
-  '@mdsvex/prettier-plugin@0.1.1':
-    resolution: {integrity: sha512-36co8EYQo5+KBzTT1a8rHlbuiNsbxVtzvVs3VZcynel+OeOHqaK/25tbqO24nQoP6lKhbAcvpEsb7tL4eyzuhA==}
+  '@mdsvex/prettier-plugin@0.1.2':
+    resolution: {integrity: sha512-jhvgF+yciAmDYjnJzkRty8lv6ewM9WSg5zAqHdzLhLwOPZIn91ATKQnQntJCdS18CnBf5xLZeVASPs2dbnw+ww==}
     peerDependencies:
       prettier: ^3.0.0
 
@@ -2740,6 +2743,8 @@ snapshots:
 
   '@mdsvex/parse@1.0.0': {}
 
+  '@mdsvex/parse@1.1.0': {}
+
   '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.0.1(katex@0.16.47)(svelte@5.58.1(@typescript-eslint/types@8.58.1))(vite@8.3.8(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.7.0)))':
     dependencies:
       mdsvex: 1.0.1(katex@0.16.47)(svelte@5.58.1(@typescript-eslint/types@8.58.1))(vite@8.3.8(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.7.0))
@@ -2753,9 +2758,9 @@ snapshots:
       mdsvex: 1.0.1(katex@0.16.47)(svelte@5.58.1(@typescript-eslint/types@8.58.1))(vite@8.3.8(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.7.0))
       svelte: 5.58.1(@typescript-eslint/types@8.58.1)
 
-  '@mdsvex/prettier-plugin@0.1.1(prettier@3.10.1)':
+  '@mdsvex/prettier-plugin@0.1.2(prettier@3.10.1)':
     dependencies:
-      '@mdsvex/parse': 1.0.0
+      '@mdsvex/parse': 1.1.0
       prettier: 3.10.1
 
   '@mdsvex/render@1.0.0(svelte@5.58.1(@typescript-eslint/types@8.58.1))':
