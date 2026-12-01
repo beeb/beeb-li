@@ -13,7 +13,7 @@
 		"postbuild": "pagefind --site .vercel/output/static && rm -rf ./static/pagefind && cp -r ./.vercel/output/static/pagefind/ ./static/pagefind/"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"@formatjs/intl-locale": "^5.5.0",
 		"@iconify-json/lucide": "^1.2.157",
 		"@iconify-json/mingcute": "^1.2.10",
